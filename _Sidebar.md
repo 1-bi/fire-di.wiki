@@ -1,1 +1,1 @@
-test# 
+* [开始](https://github.com/1-bi/fire-di/wiki/GettingStarted)
